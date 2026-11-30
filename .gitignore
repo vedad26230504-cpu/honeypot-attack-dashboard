@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+.vscode/
+data/
+my_recording/
+honeypot.db
+intel.db
+streamlit.log
+check_files.log
